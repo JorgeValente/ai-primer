@@ -13,6 +13,8 @@ It opens with a short summary of AI and why it is not intelligent.
 | Language | Read online | PDF | Status |
 |---|---|---|---|
 | English | [en/llm-primer.md](en/llm-primer.md) | [en/llm-primer.pdf](en/llm-primer.pdf) | Original, kept up to date |
+| Português | [pt/llm-primer.md](pt/llm-primer.md) | [pt/llm-primer.pdf](pt/llm-primer.pdf) | Translated from the English version of 18 Dec 2026; machine translation, not yet reviewed by a native speaker |
+| Română / limba moldovenească (Romanian / Moldovan) | [ro/llm-primer.md](ro/llm-primer.md) | [ro/llm-primer.pdf](ro/llm-primer.pdf) | Translated from the English version of 18 Dec 2026; machine translation, not yet reviewed by a native speaker |
 
 More languages are welcome: see [TRANSLATING.md](TRANSLATING.md).
 
@@ -31,7 +33,9 @@ TRANSLATING.md       how to add or update a translation
 en/                  English original
   llm-primer.md      the primer (source of truth)
   llm-primer.pdf     PDF made from it
-<lang>/              one folder per translation, same file names (e.g. pt/, es/, zh/)
+pt/                  Portuguese translation (same file names)
+ro/                  Romanian / Moldovan translation (same file names)
+<lang>/              any further translation, same file names (e.g. es/, zh/)
 scripts/
   build-pdf.sh       makes the PDF for one or all languages
   md2pdf.js          helper used by build-pdf.sh (headless Chromium)

@@ -897,6 +897,7 @@ every 3 to 6 months or after a big launch:
 | 2026-12-06 | First version. |
 | 2026-12-06 | Added 1.1, a short history from Prolog and expert systems to ChatGPT. |
 | 2026-12-10 | Added 6.6, what a powerful home PC could run each year from 2018 to 2026. |
+| 2026-12-18 | Portuguese (pt/) and Romanian / Moldovan (ro/) translations added, with PDFs. |
 | 2026-12-18 | Published on GitHub; link to the latest version added to the credits. |
 | 2026-12-18 | Credits shortened; licence CC BY 4.0. |
 | 2026-12-18 | Added Credits. |

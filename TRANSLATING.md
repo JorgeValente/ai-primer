@@ -22,7 +22,8 @@ zh/llm-primer.md     Chinese (use zh-Hans/ or zh-Hant/ if both scripts are wante
    diagram if they fit in the same width; keep the alignment.
 4. **Keep the credits and the licence line,** and add the translator under "Credits".
 5. **Prices and names** (models, companies, products) stay in their original form; currencies stay in USD.
-6. Make the PDF with `scripts/build-pdf.sh <lang>` and commit both files.
+6. Add the footer words for your language in `scripts/md2pdf.js`, make the PDF with
+   `scripts/build-pdf.sh <lang>` and commit both files. The PDF title comes from the first `# ` heading.
 7. Add the language to the table in `README.md`, with its status: *complete*, *in progress* or
    *out of date (from <date>)*.
 
