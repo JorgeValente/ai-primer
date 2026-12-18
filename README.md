@@ -44,4 +44,6 @@ scripts/
 ## Licence
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share, translate and adapt freely, including
-commercially, with credit to **Jorge Neto Valente** and a link to this repository.
+commercially, with credit to **Jorge Neto Valente** and a link to this repository. Copyright (c) 2026 Jorge Neto Valente.
+The full licence text is in [LICENSE](LICENSE); it covers the translations too. Linked third-party material (papers,
+articles, books, podcasts) is not covered and stays under its owners' terms.
